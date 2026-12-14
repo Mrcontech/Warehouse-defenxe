@@ -67,7 +67,7 @@ export default async function AboutPage() {
       </nav>
 
       <div className="mt-5 grid grid-cols-1 gap-4">
-        <Card id="architecture" title="Architecture" subtitle="From three office systems to one dashboard. Everything runs on one laptop, offline.">
+        <Card id="architecture" title="Architecture" subtitle="From three office systems to one dashboard. It runs on one laptop with no internet, or online on a server like this one.">
           <div className="grid grid-cols-1 gap-3 lg:grid-cols-[minmax(0,1.25fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,0.9fr)] lg:items-center">
             <div className="grid grid-cols-1 gap-2">
               {[
