@@ -1,0 +1,11 @@
+.git
+node_modules
+.venv
+.next
+.runtime
+.env*.local
+.DS_Store
+.agents
+.claude
+.remember
+docs
